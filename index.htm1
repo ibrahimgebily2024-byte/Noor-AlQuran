@@ -1,0 +1,18 @@
+];
+
+const box = document.getElementById('surahs');
+
+names.forEach((name,i) => {
+  let div = document.createElement('div');
+  div.className = 'item';
+  div.innerText = (i+1) + ' - سورة ' + name;
+  div.onclick = () => {
+    alert('تم اختيار سورة ' + name +
+    '\\nسيتم إضافة نص القرآن والتلاوة في المرحلة القادمة.');
+  };
+  box.appendChild(div);
+});
+</script>
+
+</body>
+</html>
